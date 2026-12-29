@@ -8,7 +8,7 @@ This repository holds the GitHub Actions and organization settings shared by the
 |-------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
 | [`check-pr-labels`](.github/actions/check-pr-labels/action.yml)   | Checks that a pull request has exactly one release label, and outputs it as the release type |
 | [`create-release`](.github/actions/create-release/action.yml)     | Creates the next semantic version tag and a GitHub release with generated notes              |
-| [`create-app-token`](.github/actions/create-app-token/action.yml) | Creates a GitHub App token for workflows                                                     |
+| [`create-app-token`](.github/actions/create-app-token/action.yaml) | Creates a GitHub App token for workflows                                                     |
 
 ### Create releases automatically
 
@@ -88,7 +88,7 @@ Ce dépôt contient les actions GitHub et les paramètres d'organisation partag�
 |-------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
 | [`check-pr-labels`](.github/actions/check-pr-labels/action.yml)   | Vérifie qu'une demande de tirage porte exactement une étiquette de version, et la transmet comme type de version |
 | [`create-release`](.github/actions/create-release/action.yml)     | Crée la prochaine étiquette de version sémantique et une version GitHub avec des notes générées                  |
-| [`create-app-token`](.github/actions/create-app-token/action.yml) | Crée un jeton d'application GitHub pour les flux de travail                                                      |
+| [`create-app-token`](.github/actions/create-app-token/action.yaml) | Crée un jeton d'application GitHub pour les flux de travail                                                      |
 
 ### Créer des versions automatiquement
 
